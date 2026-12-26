@@ -130,12 +130,12 @@ KEYWORDS = [
 # Meta descriptions (verbatim from inc/seo.php)
 # ---------------------------------------------------------------------------
 DESCRIPTIONS = {
-    '': 'Adamson Brothers Corp. — exchange listing advisory since 1998. NYSE and NASDAQ direct and conventional listings, Regulation A+ mini-offerings, and OTC uplistings, plus an international cross-border law practice. Founded in the New York metropolitan area as a FINRA broker-dealer (CRD #46684); a Wyoming corporation since 2024.',
+    '': 'Adamson Brothers Corp. — exchange listing advisory since 1998. NYSE and NASDAQ direct and conventional listings, issuer-driven Regulation A+ mini-offerings, and OTC uplistings, plus an international cross-border law practice. Founded in the New York metropolitan area as a FINRA broker-dealer (CRD #46684); a Wyoming corporation since 2024.',
     'our-story': 'The story of Adamson Brothers Corp.: founded in the New York metropolitan area in 1998 as an SEC- and FINRA-registered broker-dealer (CRD #46684) by former Prudential Securities SVP Andy Altahawi, grown into a multi-office trading and corporate finance firm, organized as a Wyoming corporation in 2024, and reborn as the exchange listing advisory house it is today.',
     'andy-altahawi': 'The full professional profile of Andy Altahawi: international attorney in practice since 1988, Senior Vice President of Investment Banking at Prudential Securities (1994), founder and CEO of Adamson Brothers (CRD #46684), and exchange listing advisor for NYSE and NASDAQ issuers worldwide.',
     'exchange-listing-advisory': 'Exchange listing advisory from Adamson Brothers: NYSE and NASDAQ listing readiness, qualification strategy, S-1/F-1 and Regulation A+ documentation coordination, exchange applications, and advisory through the first day of trading — for U.S. and international issuers.',
     'direct-listings': 'Direct listings on NYSE and NASDAQ: going public without an IPO. Market-set pricing, no lock-up, no underwriting discount. NASDAQ and NYSE direct listing requirements, timelines, and how Adamson Brothers takes companies from readiness to the opening trade.',
-    'regulation-a-going-public': 'Regulation A+ Tier 2 offerings up to $75 million — the JOBS Act mini-offering. Testing the waters, Form 1-A, SEC qualification, and pairing a public raise with a NASDAQ or NYSE listing. Plus S-1, Reg D 506(b)/506(c), and Reg S tracks, advised by Adamson Brothers.',
+    'regulation-a-going-public': 'Issuer-driven Regulation A+ Tier 2 offerings up to $75 million — the JOBS Act mini-offering. Testing the waters, Form 1-A, SEC qualification, and pairing a public raise with a NASDAQ or NYSE listing. Plus S-1, Reg D 506(b)/506(c), and Reg S tracks, advised by Adamson Brothers.',
     'uplistings': 'Uplisting advisory from Adamson Brothers: moving companies from OTCQX, OTCQB, and Pink onto NASDAQ or NYSE through gap analysis against exchange standards and a managed qualification campaign — price, float, shareholders, financial tests, and governance.',
     'sec-comments': "Andy Altahawi's public SEC comment letters on regulations in the public discourse — Regulation NMS trade-through rule (S7-2026-20), the 24-hour trading roundtable (4-913), electronic delivery (S7-2026-25), and Regulation Crypto Assets (S7-2026-27) — each linked as a full PDF on sec.gov.",
     'gallery': "Photo gallery of Andy Altahawi — founder of Adamson Brothers Corp. — at the NYSE opening bell, the NASDAQ MarketSite, Wall Street, and the Dubai cross-border desk, together with the firm's brand marks.",
@@ -143,8 +143,8 @@ DESCRIPTIONS = {
     'cross-border-law': 'The cross-border law practice of Adamson Brothers — international counsel since 1988: cross-border M&A, joint ventures, international commercial arbitration, governance counsel, and structuring foreign issuers for U.S. capital markets, in co-counsel with U.S.-admitted attorneys.',
     'record': 'Record and Regulatory History of Andy Altahawi — the four-decade career record with primary sources, maintained on his official website andyaltahawi.com.',
     'longfin-statement': "Mr. Altahawi's statement concerning the Longfin matter is published on his official website, andyaltahawi.com.",
-    'faq': "Frequently asked questions about Adamson Brothers, NYSE and NASDAQ direct and conventional listings, Regulation A+ mini-offerings, OTC uplistings, cross-border listings for international companies, fees, timelines, and the firm's regulatory record.",
-    'contact': 'Contact Adamson Brothers Corp. for confidential consultations on NYSE and NASDAQ listings, direct listings, Regulation A+ offerings, uplistings, and cross-border legal matters. Email info@directlylisted.com or WhatsApp +1 949-529-2500.',
+    'faq': "Frequently asked questions about Adamson Brothers, NYSE and NASDAQ direct and conventional listings, issuer-driven Regulation A+ mini-offerings, OTC uplistings, cross-border listings for international companies, fees, timelines, and the firm's regulatory record.",
+    'contact': 'Contact Adamson Brothers Corp. for confidential consultations on NYSE and NASDAQ listings, direct listings, issuer-driven Regulation A+ offerings, uplistings, and cross-border legal matters. Email info@directlylisted.com or WhatsApp +1 949-529-2500.',
 }
 
 # ---------------------------------------------------------------------------
@@ -153,7 +153,7 @@ DESCRIPTIONS = {
 FAQ = [
     ("The firm & how an engagement works", [
         ("What is Adamson Brothers?",
-         "Adamson Brothers Corp. is an exchange listing advisory firm that guides companies onto NYSE and NASDAQ through direct listings, conventional listings, Regulation A+ offerings, and uplistings from the OTC markets. The firm was organized in December 1998, operated in the New York metropolitan area as an SEC- and FINRA-registered broker-dealer from 1999 to 2007, and was organized as a Wyoming corporation in 2024; after its broker-dealer registration ended, it became the specialized advisory house it is today. A second segment — the international cross-border law practice of founder Andy Altahawi — handles the corporate structuring, contracts, and arbitration behind transactions that cross borders."),
+         "Adamson Brothers Corp. is an exchange listing advisory firm that guides companies onto NYSE and NASDAQ through direct listings, conventional listings, issuer-driven Regulation A+ offerings, and uplistings from the OTC markets. The firm was organized in December 1998, operated in the New York metropolitan area as an SEC- and FINRA-registered broker-dealer from 1999 to 2007, and was organized as a Wyoming corporation in 2024; after its broker-dealer registration ended, it became the specialized advisory house it is today. A second segment — the international cross-border law practice of founder Andy Altahawi — handles the corporate structuring, contracts, and arbitration behind transactions that cross borders."),
         ("Is Adamson Brothers a broker-dealer, investment adviser, or funding portal?",
          "No. Adamson Brothers Corp. is an advisory and consulting firm — it is not currently a registered broker-dealer, investment adviser, underwriter, or funding portal, and it does not offer, sell, or recommend securities. The firm operated in the New York metropolitan area as a FINRA-registered broker-dealer from 1999 to 2007; that full registered history is public at FINRA BrokerCheck under CRD #46684. Today the firm provides listing readiness, exchange qualification strategy, and transaction coordination, with U.S. legal work performed by U.S.-admitted securities attorneys in co-counsel."),
         ("How does an engagement work, step by step?",
@@ -169,7 +169,7 @@ FAQ = [
         ("What is a direct listing?",
          "A direct listing (also called a direct exchange listing or non-IPO listing) takes a company onto NYSE or NASDAQ by registering its existing shares for public trading rather than selling new shares through an underwriting syndicate — the market, not an underwriter, discovers the opening price. Existing shareholders gain liquidity from the first day of trading, with no lock-up period, no underwriting discount, and substantially lower transaction costs than a traditional IPO. Disclosure obligations are the same as for any public company: an SEC-reviewed registration statement or offering circular, audited financials, and ongoing reporting."),
         ("How is a direct listing different from an IPO?",
-         "The difference is the mechanism of arrival: an IPO sells new shares through underwriters who fix the price the night before trading, while a direct listing registers existing shares and lets the market set the opening price. A direct listing avoids the underwriting discount (traditionally around 7%), imposes no lock-up on existing holders, and requires no dilution — a company that does not need new capital does not have to issue new shares to go public. A company that does need capital can pair the listing with a Regulation A+ or registered offering."),
+         "The difference is the mechanism of arrival: an IPO sells new shares through underwriters who fix the price the night before trading, while a direct listing registers existing shares and lets the market set the opening price. A direct listing avoids the underwriting discount (traditionally around 7%), imposes no lock-up on existing holders, and requires no dilution — a company that does not need new capital does not have to issue new shares to go public. A company that does need capital can pair the listing with an issuer-driven Regulation A+ or registered offering, conducted and administered by the issuer itself."),
         ("What are the NASDAQ direct listing requirements?",
          "NASDAQ listing standards vary by tier — Capital Market, Global Market, and Global Select — and cover round-lot shareholder minimums (roughly 300–450 holders depending on tier), minimum unrestricted public float and float market value, a minimum bid price (typically $4.00), and financial tests based on equity, market value, or earnings, plus corporate governance rules including an independent board majority and audit committee. Requirements change; every Adamson Brothers engagement begins with a requirements analysis against the current NASDAQ rulebook."),
         ("What are the NYSE direct listing requirements?",
@@ -179,11 +179,11 @@ FAQ = [
         ("Can a company outside the United States list on NYSE or NASDAQ?",
          "Yes — international companies list on U.S. exchanges routinely, but the listing is the visible half of the work; the structuring beneath it is the other half. A non-U.S. issuer needs a corporate structure the SEC and the exchange can accept, financial statements audited under acceptable standards, governance that satisfies exchange rules, and home-jurisdiction approvals completed in the right order. This is where Adamson Brothers' two segments meet: the cross-border law practice structures the company, and the advisory practice takes it to the exchange."),
     ]),
-    ("Regulation A+ & offerings", [
+    ("Regulation A+ & issuer-driven offerings", [
         ("What is Regulation A+?",
          "Regulation A+ (Title IV of the JOBS Act) lets a company offer securities to the general public — accredited and non-accredited investors alike — with an SEC-qualified offering circular on Form 1-A instead of a full registration statement. Tier 2 allows up to $75 million in a rolling twelve-month period, preempts state blue-sky review, permits \"testing the waters\" before filing, and produces freely tradable securities. Paired with an exchange application, it is the \"mini-offering\": a public raise and a NASDAQ or NYSE listing in one coordinated process. The offering itself is issuer-driven and self-administered — the company conducts its own raise, with Adamson Brothers acting as advisor."),
         ("How much can a company raise under Regulation A+?",
-         "Tier 2 of Regulation A+ permits up to $75 million in a rolling twelve-month period; Tier 1 permits up to $20 million but does not preempt state review, so serious raises are almost always Tier 2. There is no legal minimum, but the fixed costs of a Reg A+ — audit, legal, qualification, and marketing — mean the path is rarely efficient below roughly $4 million."),
+         "Tier 2 of Regulation A+ permits up to $75 million in a rolling twelve-month period; Tier 1 permits up to $20 million but does not preempt state review, so serious raises are almost always Tier 2. There is no legal minimum, but the fixed costs of a Reg A+ — audit, legal, qualification, and marketing — mean the path is rarely efficient below roughly $4 million. The raise itself is issuer-driven and self-administered: the company conducts its own offering, and Adamson Brothers acts as advisor."),
         ("What is the difference between Regulation A+ and an S-1 registration?",
          "Regulation A+ qualifies an offering circular (Form 1-A) with two years of audited financials and suits public raises up to $75 million aimed at a broad investor base, while an S-1 is a full registration statement suited to larger raises, institutional audiences, or a pure direct listing with no concurrent raise. Reg A+ is limited to issuers organized in the U.S. or Canada and unavailable to most SEC-reporting companies; an S-1 has no such ceiling or eligibility limits. Which tool fits is the first structural question of an engagement."),
         ("Where do Regulation D and Regulation S fit?",
@@ -191,7 +191,7 @@ FAQ = [
     ]),
     ("Uplistings & alternative paths", [
         ("What is an uplisting from the OTC markets?",
-         "An uplisting moves a company whose shares trade on the OTC markets (OTCQX, OTCQB, or Pink) onto a national exchange — NASDAQ or NYSE — where index funds, institutions, and margin lending become available. The work is a gap analysis against the exchange's quantitative and governance standards (price, float, shareholders, financial tests, board composition), then a managed campaign to close each gap, sometimes including a reverse split or a concurrent offering. Trading history on the OTC market is part of the exchange's review."),
+         "An uplisting moves a company whose shares trade on the OTC markets (OTCQX, OTCQB, or Pink) onto a national exchange — NASDAQ or NYSE — where index funds, institutions, and margin lending become available. The work is a gap analysis against the exchange's quantitative and governance standards (price, float, shareholders, financial tests, board composition), then a managed campaign to close each gap, sometimes including a reverse split or a concurrent issuer-driven offering. Trading history on the OTC market is part of the exchange's review."),
         ("Which listing path is right for my company?",
          "It depends on three things: whether the company needs new capital, who its natural investors are, and how quickly it needs to be public. A company with liquidity needs but no capital needs points to a direct listing; a broad consumer following points to Regulation A+; institutional depth points to a conventional S-1 listing; and an existing OTC quote points to an uplisting. The first deliverable of every Adamson Brothers engagement is exactly this analysis — including, where honest, the answer that no path currently fits."),
     ]),
@@ -211,7 +211,7 @@ FAQ = [
 
 
 def faq_page_html():
-    out = ['<p class="published-note">Plain answers on listings, offerings, and the practice</p>']
+    out = ['<p class="published-note">Plain answers on listings, issuer-driven offerings, and the practice</p>']
     out.append('<p>The questions companies, shareholders, and law firms actually ask — answered directly. '
                'For anything not covered here, <a href="/contact/">contact the firm</a>: every engagement '
                'begins with a confidential conversation.</p>')
@@ -302,7 +302,7 @@ FOOTER = """<footer class="site-footer">
 <div class="footer-grid">
 <div class="footer-about">
 <div class="footer-logo"><img src="/img/adamson-brothers-logo.png" alt="Adamson Brothers" width="129" height="60"></div>
-<p>Adamson Brothers Corp. is an exchange listing advisory firm — not a broker-dealer — whose practice dates to 1998, when Adamson Brothers was founded in the New York metropolitan area as a FINRA-registered broker-dealer; that registration ended in 2007, and the firm was organized as a Wyoming corporation in 2024. NYSE and NASDAQ listing readiness, direct and conventional listings, Regulation A+ offerings, and uplistings — with an international cross-border law practice as its second segment. The firm's former broker-dealer registration (1998&ndash;2007) is public at <a href="https://brokercheck.finra.org/firm/summary/46684" target="_blank" rel="noopener">BrokerCheck (CRD #46684)</a>.</p>
+<p>Adamson Brothers Corp. is an exchange listing advisory firm — not a broker-dealer — whose practice dates to 1998, when Adamson Brothers was founded in the New York metropolitan area as a FINRA-registered broker-dealer; that registration ended in 2007, and the firm was organized as a Wyoming corporation in 2024. NYSE and NASDAQ listing readiness, direct and conventional listings, issuer-driven Regulation A+ offerings, and uplistings — with an international cross-border law practice as its second segment. The firm's former broker-dealer registration (1998&ndash;2007) is public at <a href="https://brokercheck.finra.org/firm/summary/46684" target="_blank" rel="noopener">BrokerCheck (CRD #46684)</a>.</p>
 </div>
 <div>
 <h4>Advisory</h4>
@@ -385,7 +385,7 @@ def json_ld(slug, path):
                      "postalCode": "82001", "addressCountry": "US"},
          "alternateName": "Adamson Brothers", "url": BASE + "/", "logo": logo, "image": logo,
          "foundingDate": "1998",
-         "description": "Exchange listing advisory firm — NYSE and NASDAQ direct and conventional listings, Regulation A+ offerings, and uplistings — with an international cross-border law practice as a second segment. Founded in the New York metropolitan area in 1998 as an SEC- and FINRA-registered broker-dealer (CRD #46684); organized as a Wyoming corporation in 2024.",
+         "description": "Exchange listing advisory firm — NYSE and NASDAQ direct and conventional listings, issuer-driven Regulation A+ offerings, and uplistings — with an international cross-border law practice as a second segment. Founded in the New York metropolitan area in 1998 as an SEC- and FINRA-registered broker-dealer (CRD #46684); organized as a Wyoming corporation in 2024.",
          "email": EMAIL, "telephone": "+1-949-529-2500",
          "founder": {"@id": "https://andyaltahawi.com/#andy-altahawi"},
          "sameAs": ["https://brokercheck.finra.org/firm/summary/46684"]},
@@ -397,7 +397,7 @@ def json_ld(slug, path):
                       {"@type": "CollegeOrUniversity", "name": "University of Szeged"}],
          "knowsAbout": ["NYSE direct listing", "NASDAQ direct listing", "Direct exchange listing",
                         "exchange listing advisory", "conventional exchange listings",
-                        "uplisting from OTC markets", "Regulation A+ offerings", "Mini-Offering",
+                        "uplisting from OTC markets", "issuer-driven Regulation A+ offerings", "Mini-Offering",
                         "Going public without an IPO", "Regulation D", "Regulation S", "S-1 registration",
                         "foreign issuer U.S. listings", "cross-border corporate structuring",
                         "international commercial arbitration", "co-counsel with U.S.-admitted attorneys"],
@@ -405,7 +405,7 @@ def json_ld(slug, path):
          "sameAs": ["https://x.com/andyaltahawi"]},
         {"@type": "ProfessionalService", "@id": BASE + "/#service",
          "name": "Adamson Brothers Corp. — Exchange Listing Advisory & Cross-Border Law",
-         "description": "Exchange listing advisory for NYSE and NASDAQ — direct and conventional listings, Regulation A+ mini-offerings, and uplistings — with international cross-border legal counsel in co-counsel with U.S.-admitted attorneys.",
+         "description": "Exchange listing advisory for NYSE and NASDAQ — direct and conventional listings, issuer-driven Regulation A+ mini-offerings, and uplistings — with international cross-border legal counsel in co-counsel with U.S.-admitted attorneys.",
          "url": BASE + "/", "logo": logo, "image": logo, "email": EMAIL,
          "telephone": "+1-949-529-2500",
          "founder": {"@id": "https://andyaltahawi.com/#andy-altahawi"},
@@ -413,7 +413,7 @@ def json_ld(slug, path):
                         {"@type": "Country", "name": "United Kingdom"},
                         "Europe", "Middle East", "North Africa", "Asia-Pacific", "Worldwide"],
          "serviceType": ["Exchange Listing Advisory", "NYSE Direct Listings", "NASDAQ Direct Listings",
-                         "Conventional Exchange Listings", "Regulation A+ Offerings",
+                         "Conventional Exchange Listings", "Issuer-Driven Regulation A+ Offerings",
                          "Mini-Offering Advisory", "OTC Uplisting Advisory", "Listing Readiness Assessment",
                          "S-1 Registration Support", "Cross-Border Legal Counsel",
                          "International Commercial Arbitration", "Cross-Border Corporate Structuring"]},
