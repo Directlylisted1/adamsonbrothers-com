@@ -186,6 +186,8 @@ FAQ = [
          "Tier 2 of Regulation A+ permits up to $75 million in a rolling twelve-month period; Tier 1 permits up to $20 million but does not preempt state review, so serious raises are almost always Tier 2. There is no legal minimum, but the fixed costs of a Reg A+ — audit, legal, qualification, and marketing — mean the path is rarely efficient below roughly $4 million. The raise itself is issuer-driven and self-administered: the company conducts its own offering, and Adamson Brothers acts as advisor."),
         ("What is the difference between Regulation A+ and an S-1 registration?",
          "Regulation A+ qualifies an offering circular (Form 1-A) with two years of audited financials and suits public raises up to $75 million aimed at a broad investor base, while an S-1 is a full registration statement suited to larger raises, institutional audiences, or a pure direct listing with no concurrent raise. Reg A+ is limited to issuers organized in the U.S. or Canada and unavailable to most SEC-reporting companies; an S-1 has no such ceiling or eligibility limits. Which tool fits is the first structural question of an engagement."),
+        ("Does Adamson Brothers arrange equity lines of credit (ELOCs)?",
+         "Yes. For public companies that want committed capital available after listing, the firm structures the equity line of credit and refers the transaction to a non-affiliated institutional investor. As with every financing discussed on this site, the facility is issuer-driven and self-administered: the issuer negotiates and signs the purchase agreement with the investor directly, controls the timing and size of every drawdown, and Adamson Brothers acts as advisor. The documentation, typically a committed purchase agreement and a resale registration statement, is prepared with U.S.-admitted securities counsel."),
         ("Where do Regulation D and Regulation S fit?",
          "Regulation D Rules 506(b) and 506(c) cover private placements — 506(b) to accredited investors plus up to 35 sophisticated non-accredited investors without general solicitation, and 506(c) with public solicitation to verified accredited investors only — while Regulation S covers offshore offerings to non-U.S. investors. In practice these run alongside the public track: a Reg D round funds the runway to the listing, and a Reg S tranche brings in international investors, sequenced so the offerings do not trip over each other."),
     ]),
@@ -415,7 +417,8 @@ def json_ld(slug, path):
          "serviceType": ["Exchange Listing Advisory", "NYSE Direct Listings", "NASDAQ Direct Listings",
                          "Conventional Exchange Listings", "Issuer-Driven Regulation A+ Offerings",
                          "Mini-Offering Advisory", "OTC Uplisting Advisory", "Listing Readiness Assessment",
-                         "S-1 Registration Support", "Cross-Border Legal Counsel",
+                         "S-1 Registration Support", "Equity Line of Credit (ELOC) Structuring & Referral",
+                         "Cross-Border Legal Counsel",
                          "International Commercial Arbitration", "Cross-Border Corporate Structuring"]},
     ]
     if slug == "faq":
